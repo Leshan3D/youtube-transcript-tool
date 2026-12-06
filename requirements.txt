@@ -1,0 +1,5 @@
+yt-dlp>=2025.1.1
+# optional, only for the local Whisper fallback when a video has no captions
+# faster-whisper>=1.0.0
+# optional on Linux, only when reading cookies from a chromium-family browser
+# secretstorage>=3.3.3

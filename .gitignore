@@ -1,0 +1,13 @@
+# never commit credentials
+cookies.txt
+*cookies*.txt
+
+# generated output
+transcripts/
+*.vtt
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
